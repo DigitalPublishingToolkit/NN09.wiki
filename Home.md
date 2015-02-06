@@ -11,11 +11,15 @@ e.g. `## Distributed Realities`
 ## Specific strategies = H3
 They are always begin with H2 title "Strategies" and are followed by the H3 strategies them selves.
 e.g. 
-`## Strategies`
-`The strategies aimed at containing surveillance directly have failed ...`
 
-`### The Fight Against Surveillance Should Be a Fight Against the Penal Systems`
-`The formula of ‘surveillance leads to dependency, no surveillance leads`
+<pre>
+## Strategies
+The strategies aimed at containing surveillance directly have failed ...
+...
+### The Fight Against Surveillance Should Be a Fight Against the Penal Systems
+The formula of ‘surveillance leads to dependency, no surveillance leads
+</pre>
+
 
 
 * @Andre: **EPUB chapter level = H1**
