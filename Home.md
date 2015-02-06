@@ -18,13 +18,13 @@ The strategies aimed at containing surveillance directly have failed ...
 The formula of ‘surveillance leads to dependency, no surveillance leads
 `
 
-* * @Andre: **EPUB chapter level = H1**
-* * @Andre: **TOC depth H1 or H2 ??**
+* @Andre: **EPUB chapter level = H1**
+* @Andre: **TOC depth H1 or H2 ??**
 
 
 
 # Check
-* @Miriam: License/Rights: Author in Introduction/The License sub-section describes the book as having a "WTFPDL, a derivative of the WTFPL, the ‘Do What The Fuck You Want To
+* @Miriam: **License/Rights:** Author in Introduction/The License sub-section describes the book as having a "WTFPDL, a derivative of the WTFPL, the ‘Do What The Fuck You Want To
 Public License’". What license should then the book have ???
 
 
@@ -33,5 +33,5 @@ Public License’". What license should then the book have ???
 
 
 # Metadata
-* @Miriam: The metadata on the Markdown needs to be completed
+* @Miriam: The metadata on the Markdown needs to be completed. ISBNs
 
