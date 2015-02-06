@@ -1,7 +1,7 @@
 **Notes on the development of NN09**
 ***
 
-# Headers
+# Headings Hierarchy 
 ## Rules = H1
 ## Subsections = H2
 e.g. `## Distributed Realities`         
