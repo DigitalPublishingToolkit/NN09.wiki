@@ -1,5 +1,6 @@
 **Notes on the development of NN09**
-***
+
+[[log]] of changes
 
 # Headings Hierarchy 
 ## Rules = H1
@@ -23,7 +24,7 @@ The formula of ‘surveillance leads to dependency, no surveillance leads
 
 
 * @Andre: **EPUB chapter level = H1**
-* @Andre: **TOC depth H1 or H2 ??**
+* @Andre: **TOC depth H1 <s>or H2 ??</s>**
 
 
 
